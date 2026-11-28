@@ -20,21 +20,20 @@ body, html {
 }
 
 main {
-    position: relative;
     height: 100vh;
     width: 100vw;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
 }
 
+
 section#login {
-    position: absolute;
     background-color: aliceblue;
     width: 250px;
     height: 515px;
     border-radius: 20px;
-    top: 50%;
-    left: 50%;
-
-    transform: translate(-50%, -50%);
     overflow: hidden;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.473);
     transition: width .3s, height .3s;
@@ -42,14 +41,12 @@ section#login {
 }
 
 section#login > div#img {
-    display: block;
     background: var(--lilas) url(../imagens/pexels-john-7239620.jpg) no-repeat left bottom;
     background-size: cover;
     height: 200px;
 }
 
 section#login > div#formulario {
-    display: block;
     padding: 5px;
 }
 
@@ -63,7 +60,6 @@ div#formulario > p{
 }
 
 form > div.campo {
-    display: block;
     background-color: var(--lilas);
     border: 2px solid var(--lilas);
     border-radius: 8px;
@@ -101,10 +97,11 @@ div.campo > input {
     font-size: 1em;
     width: calc(100% - 44.5px);
     height: 100%;
-    transform: translateY(-13px);
+    
     border: 0px;
     border-radius: 8px;
     padding: 4px;
+    transform: translateY(-13px);
 }
 
 div.campo > input:focus-within {
